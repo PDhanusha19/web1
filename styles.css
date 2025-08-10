@@ -1,0 +1,237 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Oswald&display=swap');/*google font*/
+
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-align: center;
+}
+
+body {
+font-family: 'Manrope', sans-serif;
+font-size: 10px;
+color: #333030;
+line-height: 15px;
+letter-spacing: 0.1px;/*youtube*/
+}
+
+
+h1 {
+font-size: 65px;
+line-height: 70px;
+color: #131212;
+}
+
+h2 {
+  
+font-size: 36px;
+margin-bottom: 40px;
+text-align: center;
+}
+
+h3 {
+font-size: 30px;
+margin-bottom: 15px;
+color: #000000;
+}
+
+
+h4 {
+font-size: 15px;
+line-height: 20px;
+}
+
+h5 {
+font-size: 10px;
+line-height: 25px;
+}
+
+.navbar-nav{
+  font-size: 20px;
+  margin-left: 70%;
+}
+
+a,.nav-link{color: black; text-decoration: none;}
+a:hover { color: rgb(34, 178, 221);}
+
+
+
+header div {
+float: left;
+font-size: 18px;
+line-height: 50px;
+margin: 5px;
+margin-left: 10%
+}
+
+
+nav ul {
+text-align: right;
+margin-right: 15%;
+line-height: 50px;
+font-size: 15px;
+}
+
+nav ul li {
+display: inline-block;/*stackoverflow*/
+}
+
+nav ul li a {
+padding: 24px 10px;
+}
+
+
+.main {
+min-width: 1000px;
+height: 700px;
+background: url('pic1.png') no-repeat;
+background-size: cover;
+background-position: center center;
+position: relative;
+filter: brightness(80%);/*stackoverflow*/
+}
+
+.main div {
+min-width: 700px;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);/*youtube*/
+text-align: center;
+color: #fff;
+
+}
+
+.vision, .mission{
+font-size: 15px;
+line-height: 25px;
+}
+
+
+.visionn {
+padding: 80px 0;
+background: #eee;
+}
+
+.visionn div {
+width: 1000px;
+margin: 0 auto;
+text-align: center;
+}
+
+.products {
+padding: 70px 0;
+}
+
+.products h2 {
+text-align: center;
+}
+
+.products div {
+width: 1000px;
+margin: 0 auto;
+}
+
+.products div section {
+width: 500px;
+height: 500px;
+float: left;
+position: relative;
+}
+
+
+.product1{
+  background: url('d6.jpg') no-repeat;
+  background-size:400px 400px;
+  background-size: 90% 90%;
+  filter:brightness(95%);
+  
+}
+.product2{ 
+  background: url('b4.jpg') no-repeat;
+  background-size:400px 400px;
+  background-size: 90% 90%;
+  filter:brightness(95%);
+}
+.product3{
+  background: url('b3.jpg') no-repeat;
+  background-size:400px 400px;
+  background-size: 90% 90%;
+  filter:brightness(95%);
+}
+.product4{
+  background: url('cot.jpg') no-repeat;
+  background-size:400px 400px;
+  filter:brightness(95%);
+  background-size: 90% 90%;
+}
+
+
+.products section p {
+position: absolute;
+top: 95%;
+left: 50%;
+transform: translate(-50%, -50%);
+text-align: center;
+color: #222222;
+font-size: 20px;
+}
+
+.test{
+width: 1000px;
+}
+
+address {
+background: #eee;
+text-align: center;
+padding: 70px 0;
+}
+
+.babycare{
+color: rgb(55, 171, 224);
+}
+
+.babycare2{
+  font-size: 13px;
+}
+
+.our {
+  height: 400px;
+  padding: 70px 0;
+  background: url('pic2.jpg') no-repeat;
+  background-size: cover;
+}
+  
+  .our div {
+  width: 1000px;
+  margin: 0 auto;
+  color: white;
+  }
+
+
+
+  table {
+    text-align: center;
+    width: 1200px;
+    border-collapse: collapse;
+    margin: auto;
+    font-size: 15px;
+    
+    }
+
+
+    th,td {
+      border: 0.5px solid rgb(34, 128, 236);
+      }
+  
+
+      
+ 
+  
+ 
+  
+  
+ 
